@@ -21,7 +21,7 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 |Additional resources mentioned|- [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)|
 
 ***
-## 📄 Mentoring Session
+## 📄 Up solve Session
 |🔍 Problem Name|💻 Code Solution|
 |-------|------|
 | Session_1 | [slides]() |
