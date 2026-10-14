@@ -1,0 +1,35 @@
+> # Introduction to C++
+**Welcome to Week 1! 🥳**
+
+This week, we will Explore the essentials of C++ programming. We’ll cover key topics such as basic syntax, data types, variables, operators, input/output operations, and error handling.
+Be sure to utilize the resources, lectures, and practice problems provided to enhance your C++ skills effectively.
+## 📚 Key Resources
+|📝 Topic| 🔗 Link|
+|-------|----------|
+|Introduction to C++ (2024 Session)|[Watch Here](https://www.youtube.com/watch?v=AGR49zMW1yw)|
+|Printing in C++|[Watch Here](https://youtu.be/EN1kX4HIPgs?si=siYnZ-defMZGpSIW)|
+|Handling Errors|[Watch Here](https://youtu.be/I11mfEdfh-4?si=WtrTpvV_ADVRhgL9)|
+|Data Types & Variables|[Watch Here](https://youtu.be/ncwIeshX7Kk?si=3JdFzyBCM6SVETO0)|
+|Logical Operators|[Watch Here](https://youtu.be/qmHE9QISuVQ?si=2xrTYZEw1YEvGnU0)|
+|Division & Modulus|[Watch Here](https://youtu.be/jJVaDl_dePk?si=MojQk9i8-om8fPZz)|
+***
+## 🎥 Lecture Session
+|📝 Topic| 🔗 Link|
+|------|-----|
+|Recording|[session]()| 
+|Slides|[slides](https://yellow-aluminum-727.notion.site/Basics-3edbcf7129f280c1a03df225d5ca5069)
+|Additional resources mentioned|- [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)|
+
+***
+## 📄 Mentoring Session
+|🔍 Problem Name|💻 Code Solution|
+|-------|------|
+| Session_1 | [slides]() |
+| **A -** [Again Twenty Five]() |
+| **B -** [Contest]() |
+| **C -** [Digit]() |
+| **D -** [Largest Number]() |
+| **E -** [Simple Sum]() |
+
+
+***
