@@ -21,15 +21,18 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 |Additional resources mentioned|- [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)|
 
 ***
-## 📄 Up solve Session
-|🔍 Problem Name|💻 Code Solution|
-|-------|------|
-| Session_1 | [slides]() |
-| **A -** [Again Twenty Five]() |
-| **B -** [Contest]() |
-| **C -** [Digit]() |
-| **D -** [Largest Number]() |
-| **E -** [Simple Sum]() |
+## 📄 Practice Sheet
+📌 How to solve your first problem in Vjudge? and how to ask for help in discord?: [Watch Here](https://www.youtube.com/watch?v=KwUqxKf-y3U)
 
 
+|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
+|----------|--------|--------|
+|Problem A|[Video]()|[Code]()|
+|Problem B|[Video]()|[Code]()|
+|Problem C|[Video]()|[Code]()| 
+|Problem D|[Video]()|[Code]()| 
+|Problem E|[Video]()|[Code]()| 
+|Problem F|[Video]()|[Code]()| 
+|Problem G|[Video]()|[Code]()| 
+   
 ***
