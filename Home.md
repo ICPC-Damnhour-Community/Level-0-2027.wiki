@@ -6,7 +6,7 @@ Welcome to the **Level 0 - 2027 Training**! This platform will guide you through
 ## 🌟 Important Platforms
 * **Vjudge Groups:**
 
-    [Join Sheets Group](https://vjudge.net/group/newcomers2025icpcdmu?r=MKMMXuZne7TSqrPLieLu)
+    [Join Sheets Group](https://vjudge.net/group/newcomers2027icpcdmu?r=MKMMXuZne7TSqrPLieLu)
 
 * **YouTube Channel:**
 
