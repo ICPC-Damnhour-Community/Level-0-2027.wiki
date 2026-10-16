@@ -6,7 +6,6 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 ## 📚 Key Resources
 |📝 Topic| 🔗 Link|
 |-------|----------|
-|Introduction to C++ (2024 Session)|[Watch Here](https://www.youtube.com/watch?v=AGR49zMW1yw)|
 |Printing in C++|[Watch Here](https://youtu.be/EN1kX4HIPgs?si=siYnZ-defMZGpSIW)|
 |Handling Errors|[Watch Here](https://youtu.be/I11mfEdfh-4?si=WtrTpvV_ADVRhgL9)|
 |Data Types & Variables|[Watch Here](https://youtu.be/ncwIeshX7Kk?si=3JdFzyBCM6SVETO0)|
@@ -16,8 +15,8 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 ## 🎥 Lecture Session
 |📝 Topic| 🔗 Link|
 |------|-----|
-|Recording|[session]()| 
-|Slides|[slides](https://yellow-aluminum-727.notion.site/Basics-3edbcf7129f280c1a03df225d5ca5069)
+|Recording|[Session]()| 
+|Slides|[Content]()
 |Additional resources mentioned|- [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)|
 
 ***
