@@ -16,7 +16,7 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 |📝 Topic| 🔗 Link|
 |------|-----|
 |Recording|[Session]()| 
-|Slides|[Content](https://app.notion.com/p/Basics-3edbcf7129f280c1a03df225d5ca5069)
+|Slides|[Content](https://yellow-aluminum-727.notion.site/Basics-3edbcf7129f280c1a03df225d5ca5069?pvs=74)
 |Additional resources mentioned|- [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)|
 
 ***
