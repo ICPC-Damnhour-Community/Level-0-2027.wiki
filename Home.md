@@ -26,12 +26,12 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |-----|--------|
 |[Week 0](./Week-0-(Getting--Started))| Introduction to programming, online judges, and setting up your environment.|
 |[Week 1](./Week-1-(Introduction-to-Cpp))| Introduction to C++: Basic structure => Syntax, Comments, Data types and variables, Operators, Input and output.|
-|[Week 2](./Week-2-(Conditions-And-Loops))| Conditions: if, else and else if / Loops: for, while, do-while.|
-|[Week 3](./Week-3-(Arrays-And-Strings)) |  Arrays: 1D, 2D, and 3D arrays / Strings: Char Arrays, and Strings Functions. |
+|[Week 2](./Week-2-(Conditions-&-Loops))| Conditions: if, else and else if / Loops: for, while, do-while.|
+|[Week 3](./Week-3-(Arrays-&-Strings)) |  Arrays: 1D, 2D, and 3D arrays / Strings: Char Arrays, and Strings Functions. |
 |[Week 4](./Week-4-(Functions)) |Functions: Creating and using functions, Built-in Functions.
 |[Week 5](./Week-5-(Time-Complexity)) | Complexity Analysis.|
 |[Week 6](./Week-6-(Recursion)) | Recursion.|
-|[Week 7](./Week-7-(Revision-and-Level1-Qualification-Contest)) | Revision and Level1 Qualification Contest|
+|[Week 7](./Week-7-(Revision-&-Level1-Qualification-Contest)) | Revision and Level1 Qualification Contest|
 
 ***
 
