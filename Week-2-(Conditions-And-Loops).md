@@ -2,6 +2,7 @@
 
 Welcome to Week 2! 🎉 This week, we’ll learn how to use conditions and loops in C++. We’ll cover conditional statements like `if-else` to make decisions in our programs, along with loops like `for`, `while`, and `do-while` to repeat actions efficiently. By the end of the week, you’ll understand how to control the flow of your programs using conditions and loops.
 
+
 ## 📚 Key Resources
 |📝 Topic|🔗 Link|
 |------|------|
@@ -15,12 +16,14 @@ Welcome to Week 2! 🎉 This week, we’ll learn how to use conditions and loops
 |While Loops 1|[Watch Here](https://youtu.be/pbu11F6X9Yg?si=9ZEpXiaZxkmpojXy)|
 |While Loops 2|[Watch Here](https://youtu.be/3ESx17kVUKo?si=I13mTZaaEqsg1GFT)|
 
-
+***
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
 |🎬 Recording| [session]()|
 |📄 Slides|[slides]()|
+
+***
 
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
