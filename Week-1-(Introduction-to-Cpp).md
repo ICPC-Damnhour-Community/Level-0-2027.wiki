@@ -26,7 +26,7 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 
 | 🔍 Problem Name | 🎥 Video Solution | 💻 Code Solution |
 |---|---|---|
-| Session Upsolve | [Session](https://youtu.be/Z3-QF-b1Lk0?si=GXp5elFNWkVo_qmf) | - |
+| Session Upsolve | [Session](https://youtu.be/Z3-QF-b1Lk0?si=GXp5elFNWkVo_qmf) |  |
 | Problem A | [Video]() | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/A.cpp) |
 | Problem B | [Video]() | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/B.cpp) |
 | Problem C | [Video]() | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/C.cpp) |
