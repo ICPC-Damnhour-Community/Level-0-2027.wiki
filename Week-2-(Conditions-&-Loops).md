@@ -23,3 +23,22 @@ Welcome to Week 2! 🎉 This week, we’ll learn how to use conditions and loops
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| Problem A | [Video]() | [Code]() |
+| Problem B | [Video]() | [Code]() |
+| Problem C | [Video]() | [Code]() |
+| Problem D | [Video]() | [Code]() |
+| Problem E | [Video]() | [Code]() |
+| Problem F | [Video]() | [Code]() |
+| Problem G | [Video]() | [Code]() |
+| Problem H | [Video]() | [Code]() |
+| Problem I | [Video]() | [Code]() |
+| Problem J | [Video]() | [Code]() |
+| Problem K | [Video]() | [Code]() |
+| Problem L | [Video]() | [Code]() |
+| Problem M | [Video]() | [Code]() |
+| Problem N | [Video]() | [Code]() |
+| Problem O | [Video]() | [Code]() |
+| Problem P | [Video]() | [Code]() |
+| Problem Q | [Video]() | [Code]() |
+| Problem R | [Video]() | [Code]() |
+
