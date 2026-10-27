@@ -33,5 +33,17 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 |Problem E|[Video]()|[Code]()| 
 |Problem F|[Video]()|[Code]()| 
 |Problem G|[Video]()|[Code]()| 
+|Problem H|[Video]()|[Code]()| 
+|Problem I|[Video]()|[Code]()| 
+|Problem J|[Video]()|[Code]()| 
+|Problem K|[Video]()|[Code]()| 
+|Problem L|[Video]()|[Code]()| 
+|Problem M|[Video]()|[Code]()| 
+|Problem N|[Video]()|[Code]()| 
+|Problem O|[Video]()|[Code]()| 
+|Problem P|[Video]()|[Code]()| 
+|Problem Q|[Video]()|[Code]()| 
+|Problem R|[Video]()|[Code]()| 
+|Problem S|[Video]()|[Code]()| 
    
 ***
