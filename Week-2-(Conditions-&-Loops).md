@@ -15,7 +15,7 @@ Welcome to Week 2! 🎉 This week, we’ll learn how to use conditions and loops
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording | [session](https://youtu.be/AazGkHUmGQk)|
+|🎬 Recording | [watch here](https://youtu.be/AazGkHUmGQk)|
 |📄 Slides|[slides](https://yellow-aluminum-727.notion.site/Control-Flow-3eebcf7129f280cdabc7c7e429f8f950?source=copy_link)|
 
 ***
