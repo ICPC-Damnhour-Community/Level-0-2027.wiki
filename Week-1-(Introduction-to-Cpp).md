@@ -23,12 +23,16 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 ## 📄 Practice Sheet
 📌 How to solve your first problem in Vjudge? and how to ask for help in discord?: [Watch Here](https://www.youtube.com/watch?v=KwUqxKf-y3U)
 
-| 🔍 Problem Name | 🎥 Video Solution |
-|---|---|---|
-| Session Upsolve | [Session](https://youtu.be/Z3-QF-b1Lk0?si=GXp5elFNWkVo_qmf) |  |
+## 🎥 Session Upsolve
 
-| 🔍 Problem Name | 💻 Code Solution |
-|---|---|---|
+| Session | Link |
+|---|---|
+| Upsolve Session | [Watch Here](https://youtu.be/Z3-QF-b1Lk0?si=GXp5elFNWkVo_qmf) |
+
+## 💻 Problem Solutions
+
+| Problem | Code |
+|---|---|
 | Problem A | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/A.cpp) |
 | Problem B | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/B.cpp) |
 | Problem C | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/C.cpp) |
