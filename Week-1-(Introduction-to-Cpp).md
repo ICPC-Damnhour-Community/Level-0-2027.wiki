@@ -25,25 +25,24 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 
 
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----------|--------|--------|
-|Problem A|[Video]()|[Code]()|
-|Problem B|[Video]()|[Code]()|
-|Problem C|[Video]()|[Code]()| 
-|Problem D|[Video]()|[Code]()| 
-|Problem E|[Video]()|[Code]()| 
-|Problem F|[Video]()|[Code]()| 
-|Problem G|[Video]()|[Code]()| 
-|Problem H|[Video]()|[Code]()| 
-|Problem I|[Video]()|[Code]()| 
-|Problem J|[Video]()|[Code]()| 
-|Problem K|[Video]()|[Code]()| 
-|Problem L|[Video]()|[Code]()| 
-|Problem M|[Video]()|[Code]()| 
-|Problem N|[Video]()|[Code]()| 
-|Problem O|[Video]()|[Code]()| 
-|Problem P|[Video]()|[Code]()| 
-|Problem Q|[Video]()|[Code]()| 
-|Problem R|[Video]()|[Code]()| 
-|Problem S|[Video]()|[Code]()| 
+|Session Upsolve|[Session](https://youtu.be/Z3-QF-b1Lk0?si=GXp5elFNWkVo_qmf)| 
+|Problem A|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/A.cpp)|
+|Problem B|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/B.cpp)|
+|Problem C|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/C.cpp)| 
+|Problem D|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/D.cpp)| 
+|Problem E|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/E.cpp)| 
+|Problem F|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/F.cpp)| 
+|Problem G|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/G.cpp)| 
+|Problem H|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/H.cpp)| 
+|Problem I|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/I.cpp)| 
+|Problem J|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/J.cpp)| 
+|Problem K|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/K.cpp)| 
+|Problem L|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/L.cpp)| 
+|Problem M|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/M.cpp)| 
+|Problem N|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/N.cpp)| 
+|Problem O|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/O.cpp)| 
+|Problem P|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/P.cpp)| 
+|Problem Q|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/Q.cpp)| 
+|Problem R|[Video]()|[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%201/R.cpp)| 
    
 ***
