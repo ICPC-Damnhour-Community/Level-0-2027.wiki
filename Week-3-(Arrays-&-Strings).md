@@ -25,5 +25,34 @@ Welcome to Week 3! 🎉 This week, we'll explore arrays and strings in C++, two 
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| Problem A | [Video]() | [Code]() |
+| Problem B | [Video]() | [Code]() |
+| Problem C | [Video]() | [Code]() |
+| Problem D | [Video]() | [Code]() |
+| Problem E | [Video]() | [Code]() |
+| Problem F | [Video]() | [Code]() |
+| Problem G | [Video]() | [Code]() |
+| Problem H | [Video]() | [Code]() |
+| Problem I | [Video]() | [Code]() |
+| Problem J | [Video]() | [Code]() |
+| Problem K | [Video]() | [Code]() |
+| Problem L | [Video]() | [Code]() |
+| Problem M | [Video]() | [Code]() |
+| Problem N | [Video]() | [Code]() |
+| Problem O | [Video]() | [Code]() |
+| Problem P | [Video]() | [Code]() |
+| Problem Q | [Video]() | [Code]() |
+| Problem R | [Video]() | [Code]() |
+| Problem S | [Video]() | [Code]() |
+| Problem T | [Video]() | [Code]() |
+| Problem U | [Video]() | [Code]() |
+| Problem V | [Video]() | [Code]() |
+| Problem W | [Video]() | [Code]() |
+| Problem X | [Video]() | [Code]() |
+| Problem Y | [Video]() | [Code]() |
+| Problem Z | [Video]() | [Code]() |
+
+
+
 
 ***
