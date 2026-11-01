@@ -23,22 +23,34 @@ Welcome to Week 2! 🎉 This week, we’ll learn how to use conditions and loops
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
-| Problem A | [Video]() | [Code]() |
-| Problem B | [Video]() | [Code]() |
-| Problem C | [Video]() | [Code]() |
-| Problem D | [Video]() | [Code]() |
-| Problem E | [Video]() | [Code]() |
-| Problem F | [Video]() | [Code]() |
-| Problem G | [Video]() | [Code]() |
-| Problem H | [Video]() | [Code]() |
-| Problem I | [Video]() | [Code]() |
-| Problem J | [Video]() | [Code]() |
-| Problem K | [Video]() | [Code]() |
-| Problem L | [Video]() | [Code]() |
-| Problem M | [Video]() | [Code]() |
-| Problem N | [Video]() | [Code]() |
-| Problem O | [Video]() | [Code]() |
-| Problem P | [Video]() | [Code]() |
-| Problem Q | [Video]() | [Code]() |
-| Problem R | [Video]() | [Code]() |
+| Problem A | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=70s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/A.cpp) |
+| Problem B | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=167s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/B.cpp) |
+| Problem C | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=310s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/C.cpp) |
+| Problem D | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=869s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/D.cpp) |
+| Problem E | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=1073s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/E.cpp) |
+| Problem F | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=1365s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/F.cpp) |
+| Problem G | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=1790s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/G.cpp) |
+| Problem H | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=1931s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/H.cpp) |
+| Problem I | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=2030s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/I.cpp) |
+| Problem J | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=2129s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/J.cpp) |
+| Problem K | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=2255s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/K.cpp) |
+| Problem L | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=2330s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/L.cpp) |
+| Problem M | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=2685s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/M.cpp) |
+| Problem N | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=2685s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/N.cpp) |
+| Problem O | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=2970s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/O.cpp) |
+| Problem P | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=3155s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/P.cpp) |
+| Problem Q | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=3585s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Q.cpp) |
+| Problem R | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=3895s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/R.cpp) |
+| Problem S | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=4081s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/S.cpp) |
+| Problem T | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=4563s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/T.cpp) |
+| Problem U | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=4781s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/U.cpp) |
+| Problem V | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=4975s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/V.cpp) |
+| Problem W | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=5175s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/W.cpp) |
+| Problem X | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=5304s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/X.cpp) |
+| Problem Y | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=6259s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Y.cpp) |
+| Problem Z | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=6530s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Z.cpp) |
+| Problem AA | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=6665s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/AA.cpp) |
+| Problem AB | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=7040s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/AB.cpp) |
+| Problem AC | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=7382s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/AC.cpp) |
+| Problem AD | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=7600s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/AD.cpp) |
 
