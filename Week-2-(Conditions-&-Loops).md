@@ -54,3 +54,21 @@ Welcome to Week 2! 🎉 This week, we’ll learn how to use conditions and loops
 | Problem AC | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=7382s&pp=0gcJCWMAwfN6Pr3D) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/AC.cpp) |
 | Problem AD | [Video](https://www.youtube.com/watch?v=d0pmtf9Lhyc&t=7600s) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/AD.cpp) |
 
+***
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/jSfmHPJ13v/contest/659413)
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - Alicia** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Alicia.cpp)
+| **B - Lune** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=457s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Lune.cpp)
+| **C - Verso** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=1000s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Verso.cpp)
+| **D - Monoco** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=1370s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Monoco.cpp)
+| **E - Esquie** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=2533s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Esquie.cpp)
+| **F - Renoir** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=2942s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Renoir.cpp)
+| **G - Gustave** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=4407s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Gustave.cpp)
+
+
+
