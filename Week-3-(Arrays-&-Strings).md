@@ -16,8 +16,8 @@ Welcome to Week 3! 🎉 This week, we'll explore arrays and strings in C++, two 
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording|[session]()
-|📄 Slides| [slides]()
+|🎬 Recording|[session](https://youtu.be/XQyIQTThJdE)
+|📄 Slides| [slides](https://yellow-aluminum-727.notion.site/Arrays-Strings-408bcf7129f2808f833ac7bc00cc93fb)
 
 ***
 
