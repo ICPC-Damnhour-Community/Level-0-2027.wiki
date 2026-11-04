@@ -62,12 +62,12 @@ Welcome to Week 2! 🎉 This week, we’ll learn how to use conditions and loops
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |------|-----|----|
-| **A - Free Palestine** | [Video](https://youtu.be/46VVZyvkxKQ?si=nBdXOGoi4veU5Mzq=180s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/A.%20Free%20Palestine)
-| **B - دي مربعة يسطا؟** | [Video](https://youtu.be/46VVZyvkxKQ?si=nBdXOGoi4veU5Mzq=259s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/B.%20%D8%AF%D9%8A%20%D9%85%D8%B1%D8%A8%D8%B9%D8%A9%20%D9%8A%D8%B3%D8%B7%D8%A7%D8%9F)
-| **C - EL-harbaneen!** | [Video](https://youtu.be/46VVZyvkxKQ?si=nBdXOGoi4veU5Mzq=650s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/C.%20EL-harbaneen!)
-| **D - سلفني شكرا** | [Video](https://youtu.be/46VVZyvkxKQ?si=nBdXOGoi4veU5Mzq=1144s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/D.%20%D8%B3%D9%84%D9%81%D9%86%D9%8A%20%D8%B4%D9%83%D8%B1%D8%A7)
-| **E - Broken Calculator** | [Video](https://youtu.be/46VVZyvkxKQ?si=nBdXOGoi4veU5Mzq=1384s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/E.%20Broken%20Calculator)
-| **F - El-Basha Tm3** | [Video](https://youtu.be/46VVZyvkxKQ?si=nBdXOGoi4veU5Mzq=1966s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/F.%20El-Basha%20Tm3)
-| **G. !تيسير بيه عبقرينوووو** | [Video](https://youtu.be/46VVZyvkxKQ?si=nBdXOGoi4veU5Mzq=2653s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/G.%20!%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%A8%D9%8A%D9%87%20%D8%B9%D8%A8%D9%82%D8%B1%D9%8A%D9%86%D9%88%D9%88%D9%88%D9%88)
+| **A - Free Palestine** | [Video](https://youtu.be/46VVZyvkxKQ?t=180s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/A.%20Free%20Palestine)
+| **B - دي مربعة يسطا؟** | [Video](https://youtu.be/46VVZyvkxKQ?t=259s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/B.%20%D8%AF%D9%8A%20%D9%85%D8%B1%D8%A8%D8%B9%D8%A9%20%D9%8A%D8%B3%D8%B7%D8%A7%D8%9F)
+| **C - EL-harbaneen!** | [Video](https://youtu.be/46VVZyvkxKQ?t=650s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/C.%20EL-harbaneen!)
+| **D - سلفني شكرا** | [Video](https://youtu.be/46VVZyvkxKQ?t=1144s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/D.%20%D8%B3%D9%84%D9%81%D9%86%D9%8A%20%D8%B4%D9%83%D8%B1%D8%A7)
+| **E - Broken Calculator** | [Video](https://youtu.be/46VVZyvkxKQ?t=1384s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/E.%20Broken%20Calculator)
+| **F - El-Basha Tm3** | [Video](https://youtu.be/46VVZyvkxKQ?t=1966s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/F.%20El-Basha%20Tm3)
+| **G. !تيسير بيه عبقرينوووو** | [Video](https://youtu.be/46VVZyvkxKQ?t=2653s) |[Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%202%20/Weekly%20Contest/G.%20!%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1%20%D8%A8%D9%8A%D9%87%20%D8%B9%D8%A8%D9%82%D8%B1%D9%8A%D9%86%D9%88%D9%88%D9%88%D9%88)
 
 
