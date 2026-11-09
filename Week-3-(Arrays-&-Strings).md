@@ -25,32 +25,33 @@ Welcome to Week 3! 🎉 This week, we'll explore arrays and strings in C++, two 
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
-| Problem A | [Video]() | [Code]() |
-| Problem B | [Video]() | [Code]() |
-| Problem C | [Video]() | [Code]() |
-| Problem D | [Video]() | [Code]() |
-| Problem E | [Video]() | [Code]() |
-| Problem F | [Video]() | [Code]() |
-| Problem G | [Video]() | [Code]() |
-| Problem H | [Video]() | [Code]() |
-| Problem I | [Video]() | [Code]() |
-| Problem J | [Video]() | [Code]() |
-| Problem K | [Video]() | [Code]() |
-| Problem L | [Video]() | [Code]() |
-| Problem M | [Video]() | [Code]() |
-| Problem N | [Video]() | [Code]() |
-| Problem O | [Video]() | [Code]() |
-| Problem P | [Video]() | [Code]() |
-| Problem Q | [Video]() | [Code]() |
-| Problem R | [Video]() | [Code]() |
-| Problem S | [Video]() | [Code]() |
-| Problem T | [Video]() | [Code]() |
-| Problem U | [Video]() | [Code]() |
-| Problem V | [Video]() | [Code]() |
-| Problem W | [Video]() | [Code]() |
-| Problem X | [Video]() | [Code]() |
-| Problem Y | [Video]() | [Code]() |
-| Problem Z | [Video]() | [Code]() |
+| Problem A | [Video](https://youtu.be/2z4j6FHsQhM?t=0) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/A.cpp) |
+| Problem B | [Video](https://youtu.be/2z4j6FHsQhM?t=122) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/B.cpp) |
+| Problem C | [Video](https://youtu.be/2z4j6FHsQhM?t=328) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/C.cpp) |
+| Problem D | [Video](https://youtu.be/2z4j6FHsQhM?t=649) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/D.cpp) |
+| Problem E | [Video](https://youtu.be/2z4j6FHsQhM?t=979) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/E.cpp) |
+| Problem F | [Video](https://youtu.be/2z4j6FHsQhM?t=1617) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/F.cpp) |
+| Problem G | [Video](https://youtu.be/2z4j6FHsQhM?t=1759) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/G.cpp) |
+| Problem H | [Video](https://youtu.be/2z4j6FHsQhM?t=3563) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/H.cpp) |
+| Problem I | [Video](https://youtu.be/2z4j6FHsQhM?t=3770) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/I.cpp) |
+| Problem J | [Video](https://youtu.be/2z4j6FHsQhM?t=4660) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/J.cpp) |
+| Problem K | [Video](https://youtu.be/2z4j6FHsQhM?t=5149) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/K.cpp) |
+| Problem L | [Video](https://youtu.be/2z4j6FHsQhM?t=5568) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/L.cpp) |
+| Problem M | [Video](https://youtu.be/2z4j6FHsQhM?t=5975) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/M.cpp) |
+| Problem N | [Video](https://youtu.be/2z4j6FHsQhM?t=6579) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/N.cpp) |
+| Problem O | [Video](https://youtu.be/2z4j6FHsQhM?t=6978) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/O.cpp) |
+| Problem P | [Video](https://youtu.be/2z4j6FHsQhM?t=7339) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/P.cpp) |
+| Problem Q | [Video](https://youtu.be/2z4j6FHsQhM?t=7724) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/Q.cpp) |
+| Problem R | [Video](https://youtu.be/2z4j6FHsQhM?t=8100) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/R.cpp) |
+| Problem S | [Video](https://youtu.be/2z4j6FHsQhM?t=8225) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/S.cpp) |
+| Problem T | [Video](https://youtu.be/2z4j6FHsQhM?t=8518) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/T.cpp) |
+| Problem U | [Video](https://youtu.be/2z4j6FHsQhM?t=8841) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/U.cpp) |
+| Problem V | [Video](https://youtu.be/2z4j6FHsQhM?t=9257) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/V.cpp) |
+| Problem W | [Video](https://youtu.be/2z4j6FHsQhM?t=9839) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/W.cpp) |
+| Problem X | [Video](https://youtu.be/2z4j6FHsQhM?t=10658) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/X.cpp) |
+| Problem Y | [Video](https://youtu.be/2z4j6FHsQhM?t=10888) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/Y.cpp) |
+| Problem Z | [Video](https://youtu.be/2z4j6FHsQhM?t=9409) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/Z.cpp) || 
+| Problem AA | [Video](https://youtu.be/2z4j6FHsQhM?t=11146) | [Code](https://github.com/ICPC-Damnhour-Community/New-Commers-2027/blob/main/Week%203/Upsolve/AA.cpp) |
 
 
 
