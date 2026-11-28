@@ -13,8 +13,8 @@ Welcome to Week 4! 🎉 This week, we’ll explore functions in C++, essential t
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording|[ session]()|
-|📄 Slides|[slides]() |
+|🎬 Recording|[ session](https://youtu.be/QuLHbP0meRc)|
+|📄 Slides|[slides](https://yellow-aluminum-727.notion.site/Functions-41fbcf7129f28074ae7ae4374de00afa) |
 
 ***
 
