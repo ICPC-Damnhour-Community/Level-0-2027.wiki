@@ -34,6 +34,9 @@ Welcome to Week 4! 🎉 This week, we’ll explore functions in C++, essential t
 | Problem J | [Video]() | [Code]() |
 | Problem K | [Video]() | [Code]() |
 | Problem L | [Video]() | [Code]() |
+| Problem M | [Video]() | [Code]() |
+| Problem N | [Video]() | [Code]() |
+| Problem O | [Video]() | [Code]() |
 
 
 ## 🏆 Weekly Contest
