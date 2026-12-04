@@ -5,9 +5,9 @@ Welcome to Week 4! 🎉 This week, we’ll explore functions in C++, essential t
 ## 📚 Resources
 | 📝 Topic | Type | 🔗 Link |
 |-----------|------|----------|
-| Functions 1  | 🎬 Video | [▶ Watch Here]() |
-| Functions 2  | 🎬 Video | [▶ Watch Here]() |
-| Built-In Functions `<algorithm>` | 🎬 Video | [▶ Watch Here]() |
+|  | 🎬 Video | [▶ Watch Here]() |
+|  | 🎬 Video | [▶ Watch Here]() |
+
 ***
 
 ## 🎥 Lecture Session
