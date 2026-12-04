@@ -34,3 +34,18 @@ Welcome to Week 4! 🎉 This week, we’ll explore functions in C++, essential t
 | Problem J | [Video]() | [Code]() |
 | Problem K | [Video]() | [Code]() |
 | Problem L | [Video]() | [Code]() |
+
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems]()
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - | [Video]() |[Code]()
+| **B - | [Video]() |[Code]()
+| **C - | [Video]() |[Code]()
+| **D - | [Video]() |[Code]()
+| **E - | [Video]() |[Code]()
+| **F - | [Video]() |[Code]()
+| **G - | [Video]() |[Code]()
