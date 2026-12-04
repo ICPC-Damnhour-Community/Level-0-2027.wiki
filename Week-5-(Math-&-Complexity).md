@@ -1,4 +1,4 @@
-# Functions
+# Math & Complexity
 
 Welcome to Week 4! 🎉 This week, we’ll explore functions in C++, essential tools for writing clean and efficient programs. We’ll cover creating and using functions, as well as built-in functions. By the end of this week, you'll understand how to define and use functions effectively. Let’s get started! 🚀
 ***
