@@ -22,3 +22,15 @@ Welcome to Week 4! 🎉 This week, we’ll explore functions in C++, essential t
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| Problem A | [Video]() | [Code]() |
+| Problem B | [Video]() | [Code]() |
+| Problem C | [Video]() | [Code]() |
+| Problem D | [Video]() | [Code]() |
+| Problem E | [Video]() | [Code]() |
+| Problem F | [Video]() | [Code]() |
+| Problem G | [Video]() | [Code]() |
+| Problem H | [Video]() | [Code]() |
+| Problem I | [Video]() | [Code]() |
+| Problem J | [Video]() | [Code]() |
+| Problem K | [Video]() | [Code]() |
+| Problem L | [Video]() | [Code]() |
